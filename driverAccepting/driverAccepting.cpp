@@ -21,25 +21,16 @@ DriverLicense ReadDriverLicense(DriverLicense &dl)
 
 bool IsEligibleForDriving(DriverLicense dl)
 {
-	if (dl.age >= 18 && dl.hasLicense || dl.hasRecommendation)
-	{
-		return true;
-	}
-	else
-	{
-		return false;
-	}
+	return((dl.age >= 18 && dl.hasLicense || dl.hasRecommendation));
+
+	
 }
 void PrintEligibility(DriverLicense dl)
 {
-	if (IsEligibleForDriving(dl))
-	{
-		cout << "You are eligible for driving." << endl;
-	}
-	else
-	{
-		cout << "You are not eligible for driving." << endl;
-	}
+	IsEligibleForDriving(dl)?cout << "You are eligible for driving." << endl
+	
+		:cout << "You are not eligible for driving." << endl;
+	
 }
 
 int main()
