@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "RectangleArea\\x64\\Debug\\RectangleArea.cpp.obj.dt.obj",
+            "outputs": [
+                "RectangleArea\\x64\\Debug\\RectangleArea.cpp.obj.dt.module.json",
+                "RectangleArea\\x64\\Debug\\RectangleArea.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
