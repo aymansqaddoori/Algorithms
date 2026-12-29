@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CircleAr.b7008955\\x64\\Debug\\CircleAreaByDiameter.cpp.obj.dt.obj",
+            "outputs": [
+                "CircleAr.b7008955\\x64\\Debug\\CircleAreaByDiameter.cpp.obj.dt.module.json",
+                "CircleAr.b7008955\\x64\\Debug\\CircleAreaByDiameter.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

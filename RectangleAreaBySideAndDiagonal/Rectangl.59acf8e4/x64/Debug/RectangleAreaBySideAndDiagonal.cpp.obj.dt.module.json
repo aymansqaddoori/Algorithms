@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Rectangl.59acf8e4\\x64\\Debug\\RectangleAreaBySideAndDiagonal.cpp.obj.dt.obj",
+            "outputs": [
+                "Rectangl.59acf8e4\\x64\\Debug\\RectangleAreaBySideAndDiagonal.cpp.obj.dt.module.json",
+                "Rectangl.59acf8e4\\x64\\Debug\\RectangleAreaBySideAndDiagonal.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

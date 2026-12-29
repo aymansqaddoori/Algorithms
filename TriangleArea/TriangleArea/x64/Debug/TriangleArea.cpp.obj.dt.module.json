@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "TriangleArea\\x64\\Debug\\TriangleArea.cpp.obj.dt.obj",
+            "outputs": [
+                "TriangleArea\\x64\\Debug\\TriangleArea.cpp.obj.dt.module.json",
+                "TriangleArea\\x64\\Debug\\TriangleArea.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

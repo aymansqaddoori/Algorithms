@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CircleAr.ea9e1451\\x64\\Debug\\CircleAreaInscribedInSquare.cpp.obj.dt.obj",
+            "outputs": [
+                "CircleAr.ea9e1451\\x64\\Debug\\CircleAreaInscribedInSquare.cpp.obj.dt.module.json",
+                "CircleAr.ea9e1451\\x64\\Debug\\CircleAreaInscribedInSquare.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
