@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "MaxOfThreeNum\\x64\\Debug\\MaxOfThreeNum.cpp.obj.dt.obj",
+            "outputs": [
+                "MaxOfThreeNum\\x64\\Debug\\MaxOfThreeNum.cpp.obj.dt.module.json",
+                "MaxOfThreeNum\\x64\\Debug\\MaxOfThreeNum.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
