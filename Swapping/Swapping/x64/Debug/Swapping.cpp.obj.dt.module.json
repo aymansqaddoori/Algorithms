@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Swapping\\x64\\Debug\\Swapping.cpp.obj.dt.obj",
+            "outputs": [
+                "Swapping\\x64\\Debug\\Swapping.cpp.obj.dt.module.json",
+                "Swapping\\x64\\Debug\\Swapping.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
